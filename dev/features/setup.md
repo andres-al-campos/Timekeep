@@ -1,6 +1,6 @@
 # Setup
 
-Updated 2026-10-25 11:38, at 1.0.1.
+Updated 2026-12-22 09:13, at 1.0.1.
 
 Getting events in: two Shortcuts automations tell Timekeep each time a chosen
 app opens or closes. iOS has no API that hands an app your usage, so this is
@@ -38,5 +38,7 @@ in View Raw Events.
   search. It's the one thing that leaves the phone; events and sessions don't.
 - The Is Closed trigger doesn't fire when the phone locks (seen 2026-10-23);
   see the Activity log's Gotchas for what that does to sessions.
+- "Unknown Action" in the automations means the installed build lost its
+  Shortcuts actions. Run `./build.sh` again: it won't install a build without them.
 - An app not in the automations' triggers is never seen: its time goes to the
   app opened before it, until the next event.
