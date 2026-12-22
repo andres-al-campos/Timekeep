@@ -1,4 +1,16 @@
+<div align="center">
+
+<img src="docs/icon.png" width="128" alt="">
+
 # Timekeep
+
+**See when you used each app, not just how long.**
+
+<a href="#build--install"><img src="docs/build.svg" height="52" alt="Build it for iPhone"></a>
+
+Free and open source
+
+</div>
 
 A screen time tracker that keeps the **timestamps**, so you can see *when* you used each
 app, not just how long.
